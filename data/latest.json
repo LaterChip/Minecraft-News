@@ -1,6 +1,6 @@
 {
   "meta": {
-    "generated_at": "2026-12-22T13:25:20.862794+08:00",
+    "generated_at": "2026-12-23T12:40:35.930577+08:00",
     "generator": "fetch_minecraft_news.py",
     "version": "2.0.0",
     "sources": {
@@ -18,7 +18,7 @@
       "netease_news": 5,
       "netease_features": 6
     },
-    "elapsed_seconds": 1.18
+    "elapsed_seconds": 0.87
   },
   "java": {
     "edition": "java",
@@ -2521,7 +2521,7 @@
         "version": "26.4.1"
       }
     ],
-    "fetched_at": "2026-12-22T13:25:19.687177+08:00",
+    "fetched_at": "2026-12-23T12:40:35.073748+08:00",
     "source": "https://launchermeta.mojang.com/mc/game/version_manifest.json",
     "notes": [
       "共有 105 个历史正式版, 770 个快照/预发布"
@@ -2669,7 +2669,7 @@
         "version": "1.26.33"
       }
     ],
-    "fetched_at": "2026-12-22T13:25:19.687621+08:00",
+    "fetched_at": "2026-12-23T12:40:35.073870+08:00",
     "source": "https://feedback.minecraft.net + 公开版本号",
     "notes": []
   },
@@ -2816,7 +2816,7 @@
         "version": "—"
       }
     ],
-    "fetched_at": "2026-12-22T13:25:19.687802+08:00",
+    "fetched_at": "2026-12-23T12:40:35.074090+08:00",
     "source": "https://mc.163.com + 公开资料",
     "notes": []
   }
